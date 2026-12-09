@@ -24,7 +24,7 @@ case "$selected" in
     3)
         systemctl reboot
         ;;
-    5)
+    4)
         systemctl poweroff
         ;;
 esac
